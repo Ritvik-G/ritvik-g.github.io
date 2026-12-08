@@ -9,63 +9,60 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
+  },{id: "nav-research",
+          title: "research",
+          description: "Graceful fallback and evaluation-gated self-improvement in agentic systems",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-publications",
+          title: "publications",
+          description: "All papers, newest first.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-talks-amp-service",
+          title: "talks &amp; service",
           description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/service/";
+          },
+        },{id: "nav-teaching",
+          title: "teaching",
+          description: "Teaching and mentorship",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/teaching/";
+          },
+        },{id: "nav-research-notes",
+          title: "research notes",
+          description: "Essays, paper explainers, and working notes",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/notes/";
+          },
+        },{id: "news-started-my-ph-d-in-computer-science-at-the-university-of-south-carolina",
+          title: 'Started my Ph.D. in Computer Science at the University of South Carolina.',
           description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2.html";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
+          section: "News",},{id: "news-joined-adt-as-an-artificial-intelligence-intern",
+          title: 'Joined ADT as an Artificial Intelligence Intern.',
           description: "",
-          section: "News",},{id: "projects-project-1",
-          title: 'project 1',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project.html";
-            },},{id: "projects-project-2",
-          title: 'project 2',
-          description: "a project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/2_project.html";
-            },},{id: "projects-project-3-with-very-long-name",
-          title: 'project 3 with very long name',
-          description: "a project that redirects to another website",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/3_project.html";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/4_project.html";
-            },},{id: "projects-project-5",
-          title: 'project 5',
-          description: "a project with a background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/5_project.html";
-            },},{id: "projects-project-6",
-          title: 'project 6',
-          description: "a project with no image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/6_project.html";
-            },},{id: "projects-project-7",
-          title: 'project 7',
-          description: "with background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/7_project.html";
-            },},{id: "projects-project-8",
-          title: 'project 8',
-          description: "an other project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/8_project.html";
-            },},{id: "projects-project-9",
-          title: 'project 9',
-          description: "another project with an image 🎉",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/9_project.html";
-            },},{
+          section: "News",},{id: "news-began-serving-as-artificial-intelligence-advisor-to-adt",
+          title: 'Began serving as Artificial Intelligence Advisor to ADT.',
+          description: "",
+          section: "News",},{id: "news-dyno-received-the-best-paper-award-at-the-aaai-2026-lamas-workshop",
+          title: 'DYNO received the Best Paper Award at the AAAI 2026 LaMAS Workshop.',
+          description: "",
+          section: "News",},{id: "news-joined-microsoft-ai-in-redmond-as-a-data-scientist-intern",
+          title: 'Joined Microsoft AI in Redmond as a Data Scientist Intern.',
+          description: "",
+          section: "News",},{id: "news-presented-at-the-aaai-2026-fall-symposium-series-where-i-also-served-as-a-panelist-and-session-chair",
+          title: 'Presented at the AAAI 2026 Fall Symposium Series, where I also served as...',
+          description: "",
+          section: "News",},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',

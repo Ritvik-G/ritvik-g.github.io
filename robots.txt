@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://ritvik-g.github.io/sitemap.xml
+Sitemap: https://ritvikg.com/sitemap.xml
