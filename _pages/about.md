@@ -2,29 +2,29 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://sc.edu/'>University of South Carolina</a>. Computer Science and Engineering.
+subtitle: Ph.D. Student in Computer Science · <a href='https://aiisc.cse.sc.edu/'>AI Institute</a>, <a href='https://sc.edu/'>University of South Carolina</a>
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
+  image_circular: false
+  more_info:
 
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: true
+social: true
 
 announcements:
-  enabled: false # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
+  enabled: true
+  scrollable: true
+  limit: 6
 ---
 
-I am a Ph.D. student at [**IRT Group, AI Institute**](https://aiisc.cse.sc.edu/) advised by [**Amit Sheth**](https://amit.aiisc.ai/) since July 2024.
+I am a Ph.D. student in the IRT Group at the [AI Institute](https://aiisc.cse.sc.edu/), University of South Carolina, advised by [Prof. Amit Sheth](https://amit.aiisc.ai/).
 
-My research focuses on bridging **general-purpose** models with **expert-level** intelligence via [Neuro-Symbolic](https://en.wikipedia.org/wiki/Neuro-symbolic_AI) approaches. I'm interested in developing ***intelligent***, ***robust*** and ***trustworthy*** AI infrastructure to enable **efficient**, **affordable** and [**Human-Centric**](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction) applications.
+I study **graceful fallback in LLM-based agentic systems**: how agents detect, localize, and recover from failure rather than replanning from scratch or reporting unverified success. My work builds toward evaluation-gated recursive self-improvement through [orchestration, evaluation, and improvement]({{ '/research/' | relative_url }}), drawing on neurosymbolic AI and knowledge graphs.
 
-Beyond academia, I work with industry collaborators to figure out the most efficient and cost-effective ways to optimize their workflows via Neuro-Symbolic methods. Currently, I serve as ***Advisor of Artificial Intelligence*** for [ADT](https://www.adt.com/) since August 2025.
+I also work closely with industry. I was a Data Scientist Intern at **Microsoft AI** (Summer 2026), and I have advised [ADT](https://www.adt.com/) on artificial intelligence since August 2025, following an internship there.
 
-<!-- Quick Links: [Curriculum Vitae](), [Resume](https://github.com/Ritvik-G/Ritvik-G/blob/main/Resume.pdf) -->
+**Honors:** Best Paper Award, AAAI 2026 LaMAS Workshop · Magellan Scholar Research Grant (2025–2026)
+
 Quick Links: [Resume](https://github.com/Ritvik-G/Ritvik-G/blob/main/Resume.pdf)

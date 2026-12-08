@@ -1,9 +1,14 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
+"AAAI":
   color: "#00369f"
-
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
-  color: "#009f36"
+"ACL":
+  color: "#b31b1b"
+"AAMAS":
+  color: "#1f6f50"
+"ICML":
+  color: "#6a2c91"
+"NeurIPS":
+  color: "#5b3f9e"
+"EMNLP":
+  color: "#8c1c13"
+"arXiv":
+  color: "#6c757d"
