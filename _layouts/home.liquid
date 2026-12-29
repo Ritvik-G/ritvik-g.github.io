@@ -1,0 +1,113 @@
+---
+layout: default
+---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://ritvikg.com/#person",
+  "name": "Ritvik Garimella",
+  "url": "https://ritvikg.com/",
+  "image": "https://ritvikg.com/assets/img/prof_pic.jpg",
+  "jobTitle": "Ph.D. Student in Computer Science",
+  "description": "Ph.D. student at the University of South Carolina AI Institute studying graceful fallback in LLM-based agentic systems: orchestration, evaluation, and improvement.",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of South Carolina, AI Institute",
+    "url": "https://aiisc.cse.sc.edu/"
+  },
+  "knowsAbout": [
+    "LLM-based agents",
+    "Agentic AI",
+    "Multi-agent systems",
+    "Neurosymbolic AI",
+    "Knowledge graphs",
+    "Evaluation of language models",
+    "Graceful fallback and failure recovery",
+    "Function calling"
+  ],
+  "sameAs": [
+    "https://github.com/ritvik-g",
+    "https://scholar.google.com/citations?user=Qoo3fZIAAAAJ",
+    "https://www.linkedin.com/in/ritvikg"
+  ]
+}
+</script>
+<div class="home">
+  <header class="hero">
+    {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+    <div class="hero-photo">
+      {% include figure.liquid loading="eager" path=profile_image_path class="img-fluid rounded-circle z-depth-1" alt="Ritvik Garimella" cache_bust=true %}
+    </div>
+    <div class="hero-text">
+      <h1 class="post-title">
+        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.last_name }}
+      </h1>
+      <p class="desc">{{ page.subtitle }}</p>
+      <div class="contact-icons hero-icons">{% include social.liquid %}</div>
+    </div>
+  </header>
+
+  <section id="about" class="home-section">
+    <h2>about</h2>
+    {% capture about_md %}{% include sections/about.md %}{% endcapture %}
+    <div class="clearfix">{{ about_md | markdownify }}</div>
+    {% if page.selected_papers %}
+      <h3 class="subsection">selected publications</h3>
+      {% include selected_papers.liquid %}
+      <p class="section-more"><a href="#publications">All publications ↓</a></p>
+    {% endif %}
+  </section>
+
+  <section id="research" class="home-section">
+    <h2>research</h2>
+    {% capture research_md %}{% include sections/research.md %}{% endcapture %}
+    {{ research_md | markdownify }}
+  </section>
+
+  <section id="news" class="home-section">
+    <h2>news</h2>
+    {% include news.liquid limit=true %}
+  </section>
+
+  <section id="publications" class="home-section">
+    <h2>publications</h2>
+    <p class="section-intro">
+      All papers, newest first. Citation metrics are on
+      <a href="https://scholar.google.com/citations?user=Qoo3fZIAAAAJ">Google Scholar</a>.
+    </p>
+    <div class="topic-filter" role="group" aria-label="Filter papers by topic">
+      <span class="topic-label">Topic:</span>
+      <button type="button" class="chip active" data-topic="all">All</button>
+      <button type="button" class="chip" data-topic="orchestration">Orchestration</button>
+      <button type="button" class="chip" data-topic="evaluation">Evaluation</button>
+      <button type="button" class="chip" data-topic="improvement">Improvement</button>
+      <button type="button" class="chip" data-topic="knowledge">Knowledge &amp; grounding</button>
+      <button type="button" class="chip" data-topic="trust">Trust in generated content</button>
+      <button type="button" class="chip" data-topic="applied">Applied AI</button>
+    </div>
+    <p class="topic-count" id="topic-count" aria-live="polite"></p>
+    {% include bib_search.liquid %}
+    <div class="publications">
+      {% bibliography %}
+    </div>
+  </section>
+
+  <section id="service" class="home-section">
+    <h2>talks &amp; service</h2>
+    {% capture service_md %}{% include sections/service.md %}{% endcapture %}
+    {{ service_md | markdownify }}
+  </section>
+
+  <section id="teaching" class="home-section">
+    <h2>teaching &amp; mentorship</h2>
+    {% capture teaching_md %}{% include sections/teaching.md %}{% endcapture %}
+    {{ teaching_md | markdownify }}
+  </section>
+
+  <section class="home-section notes-callout">
+    <h2>research notes</h2>
+    <p>Essays, paper explainers, and working notes live in a <a href="{{ '/notes/' | relative_url }}">separate section</a>.</p>
+  </section>
+</div>
+<script defer src="{{ '/assets/js/home.js' | relative_url | bust_file_cache }}"></script>

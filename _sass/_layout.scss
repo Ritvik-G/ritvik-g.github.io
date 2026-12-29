@@ -51,3 +51,140 @@ body.sticky-bottom-footer {
 *****************************************************************************/
 
 // TODO: redefine projects layout.
+
+/* ---------- Single-page home ---------- */
+html { scroll-behavior: smooth; }
+
+.home {
+  .hero {
+    display: flex;
+    align-items: center;
+    gap: 1.75rem;
+    padding: 1.5rem 0 1rem;
+
+    .hero-photo {
+      flex: 0 0 150px;
+      max-width: 150px;
+    }
+    .hero-text { flex: 1 1 auto; }
+    .post-title { margin-bottom: 0.25rem; }
+    .desc { margin-bottom: 0.5rem; }
+    .hero-icons { font-size: 1.6rem; margin: 0; padding: 0; }
+  }
+
+  .home-section {
+    scroll-margin-top: 80px;
+    padding: 2.25rem 0 1.5rem;
+    border-top: 1px solid var(--global-divider-color);
+
+
+    > h2 { margin-bottom: 1rem; }
+    .subsection { margin-top: 2rem; font-size: 1.25rem; }
+    .section-more { text-align: right; margin-top: 0.5rem; }
+    .section-intro { color: var(--global-text-color-light); }
+    h3 { font-size: 1.4rem; margin-top: 2.25rem; margin-bottom: 0.6rem; }
+    table { margin-bottom: 1rem; }
+  }
+
+  .topic-filter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0.75rem 0 0.5rem;
+
+    .topic-label { font-weight: 600; margin-right: 0.25rem; }
+
+    .chip {
+      border: 1px solid var(--global-divider-color);
+      background: transparent;
+      color: var(--global-text-color);
+      border-radius: 999px;
+      padding: 0.15rem 0.8rem;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+
+      &:hover { border-color: var(--global-theme-color); }
+      &.active {
+        background: var(--global-theme-color);
+        border-color: var(--global-theme-color);
+        color: var(--global-hover-text-color, #fff);
+      }
+    }
+  }
+
+  .topic-count { font-size: 0.85rem; color: var(--global-text-color-light); min-height: 1.2rem; margin-bottom: 0.25rem; }
+
+  .topic-hidden { display: none !important; }
+}
+
+@media (max-width: 576px) {
+  .home .hero { flex-direction: column; text-align: center; }
+}
+
+/* Keep the sticky navbar from hiding anchored papers. */
+.publications [id] { scroll-margin-top: 80px; }
+
+/* ---------- Modern look: Inter, soft grey page, card sections ---------- */
+body,
+.navbar,
+.table,
+.chip,
+button {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+body { font-weight: 400; line-height: 1.65; }
+
+h1, h2, h3, h4 { font-weight: 650; letter-spacing: -0.01em; }
+.post-title { font-weight: 400; }
+
+#navbar {
+  background: color-mix(in srgb, var(--global-bg-color) 82%, transparent);
+  backdrop-filter: saturate(180%) blur(12px);
+  -webkit-backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid var(--global-divider-color);
+  box-shadow: none;
+}
+.navbar .nav-link { font-weight: 500; font-size: 0.92rem; }
+
+.home {
+  .hero {
+    background: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 16px;
+    padding: 1.75rem;
+    margin-top: 1.5rem;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+    .post-title { font-weight: 300; font-size: 2.4rem; }
+    .post-title .font-weight-bold { font-weight: 700; }
+  }
+
+  .home-section {
+    background: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 16px;
+    padding: 1.75rem 2rem 1.5rem;
+    margin-top: 1.5rem;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+
+    > h2 {
+      font-size: 1.6rem;
+      text-transform: capitalize;
+      padding-bottom: 0.4rem;
+      margin-bottom: 1.1rem;
+      border-bottom: 2px solid var(--global-theme-color);
+      display: inline-block;
+    }
+    h3 { font-size: 1.15rem; margin-top: 1.9rem; }
+    .subsection { text-transform: capitalize; }
+  }
+
+  .news .table { margin-bottom: 0; }
+}
+
+footer.fixed-bottom, footer.sticky-bottom { background: transparent; }
+
+@media (max-width: 576px) {
+  .home .home-section { padding: 1.25rem 1.1rem 1rem; border-radius: 12px; }
+}

@@ -1,0 +1,29 @@
+---
+permalink: /llms.txt
+sitemap: false
+---
+# Ritvik Garimella
+
+> Ph.D. student in Computer Science at the AI Institute, University of South Carolina (advisor: Amit Sheth). Research on graceful fallback in LLM-based agentic systems: how agents detect, localize, and recover from failure. The program has three parts: orchestration, evaluation, and improvement, with a neurosymbolic and knowledge-graph foundation.
+
+This is a single-page academic homepage. Every section below is an anchor on the home page.
+
+## Main page sections
+- [About]({{ site.url }}/#about): bio, affiliation, honors, selected publications
+- [Research]({{ site.url }}/#research): the research program and where each paper fits
+- [News]({{ site.url }}/#news): dated updates
+- [Publications]({{ site.url }}/#publications): all papers, filterable by topic
+- [Talks & service]({{ site.url }}/#service): talks, panels, reviewing, organization
+- [Teaching & mentorship]({{ site.url }}/#teaching): teaching assistantships, mentoring, guest lectures
+
+## Research notes
+- [Research notes]({{ site.url }}/notes/): essays, paper explainers, and working notes
+- [Feed]({{ site.url }}/feed.xml): Atom feed of notes
+
+## Elsewhere
+- [Google Scholar](https://scholar.google.com/citations?user=Qoo3fZIAAAAJ)
+- [GitHub](https://github.com/ritvik-g)
+- [LinkedIn](https://www.linkedin.com/in/ritvikg)
+
+## Citing the work
+Each paper on the Publications section has a BibTeX button. Prefer the paper's own page or PDF over summaries of this site.

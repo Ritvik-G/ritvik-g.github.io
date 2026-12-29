@@ -1,18 +1,17 @@
 ---
-layout: page
+layout: none
 permalink: /publications/
 title: publications
-description: All papers, newest first.
-nav: true
-nav_order: 2
+sitemap: false
 ---
-
-Citation metrics are on [Google Scholar](https://scholar.google.com/citations?user=Qoo3fZIAAAAJ).
-
-{% include bib_search.liquid %}
-
-<div class="publications">
-
-{% bibliography %}
-
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Redirecting…</title>
+<link rel="canonical" href="{{ '/#publications' | relative_url }}">
+<meta http-equiv="refresh" content="0; url={{ '/#publications' | relative_url }}">
+<script>location.replace("{{ '/#publications' | relative_url }}");</script>
+</head>
+<body><p>Redirecting to <a href="{{ '/#publications' | relative_url }}">publications</a>…</p></body>
+</html>
