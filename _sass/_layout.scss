@@ -188,3 +188,40 @@ footer.fixed-bottom, footer.sticky-bottom { background: transparent; }
 @media (max-width: 576px) {
   .home .home-section { padding: 1.25rem 1.1rem 1rem; border-radius: 12px; }
 }
+
+/* ---------- Fixes: publications readability and phone layout ---------- */
+/* Venue badges: white text on their colored background. */
+.publications abbr.badge,
+.publications abbr.badge a,
+.publications abbr.badge div {
+  color: #fff !important;
+  font-weight: 600;
+  text-shadow: none;
+}
+
+/* Use the full card width for paper text (theme leaves a third empty). */
+.publications .row > .col-sm-8 {
+  flex: 0 0 83.3333%;
+  max-width: 83.3333%;
+}
+
+@media (max-width: 767px) {
+  .publications .row > .col-sm-8 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  /* Venue badge: a small tag, not a full-width bar. */
+  .publications .abbr { margin-bottom: 0.35rem; }
+  .publications abbr.badge.w-100 {
+    width: auto !important;
+    display: inline-block;
+    padding: 0.2rem 0.8rem;
+  }
+  .home .home-section table td,
+  .home .home-section table th {
+    font-size: 0.85rem;
+    padding-right: 0.6rem;
+    vertical-align: top;
+  }
+  .home .hero .post-title { font-size: 2rem; }
+}

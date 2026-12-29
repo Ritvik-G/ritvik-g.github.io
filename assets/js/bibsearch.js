@@ -50,12 +50,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   };
 
-  const updateInputField = () => {
-    const hashValue = decodeURIComponent(window.location.hash.substring(1)); // Remove the '#' character
-    document.getElementById("bibsearch").value = hashValue;
-    filterItems(hashValue);
-  };
-
   // Sensitive search. Only start searching if there's been no input for 300 ms
   let timeoutId;
   document.getElementById("bibsearch").addEventListener("input", function () {
@@ -64,7 +58,6 @@ document.addEventListener("DOMContentLoaded", function () {
     timeoutId = setTimeout(filterItems(searchTerm), 300);
   });
 
-  window.addEventListener("hashchange", updateInputField); // Update the filter when the hash changes
-
-  updateInputField(); // Update filter when page loads
+  // Note: the filter is NOT tied to the URL hash. On this single-page site the
+  // hash is used for section links (#research, #teaching, ...).
 });

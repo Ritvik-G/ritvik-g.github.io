@@ -52,6 +52,16 @@
   }
   window.addEventListener('hashchange', revealHash);
 
+  // ---- Phone menu: close after choosing a section, drop focus highlight ----
+  document.querySelectorAll('#navbarNav a.nav-link').forEach(function (a) {
+    a.addEventListener('click', function () {
+      a.blur();
+      var menu = document.getElementById('navbarNav');
+      var toggler = document.querySelector('.navbar-toggler');
+      if (menu && menu.classList.contains('show') && toggler) toggler.click();
+    });
+  });
+
   // ---- Scroll-spy for the section links in the navbar ----
   var links = {};
   document.querySelectorAll('#navbarNav a[data-section]').forEach(function (a) {
