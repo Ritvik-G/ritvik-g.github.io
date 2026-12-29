@@ -3,41 +3,13 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-about",
-    title: "about",
+    id: "nav-ph-d-student-agentic-ai-systems",
+    title: "Ph.D. Student, Agentic AI Systems",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-research",
-          title: "research",
-          description: "One program, three questions, and where each paper fits",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/research/";
-          },
-        },{id: "nav-publications",
-          title: "publications",
-          description: "All papers, newest first.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/publications/";
-          },
-        },{id: "nav-talks-amp-service",
-          title: "talks &amp; service",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/service/";
-          },
-        },{id: "nav-teaching",
-          title: "teaching",
-          description: "Teaching and mentorship",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/teaching/";
-          },
-        },{id: "nav-research-notes",
+  },{id: "nav-research-notes",
           title: "research notes",
           description: "Essays, paper explainers, and working notes",
           section: "Navigation",
