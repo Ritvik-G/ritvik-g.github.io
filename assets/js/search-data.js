@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "research",
-          description: "Graceful fallback and evaluation-gated self-improvement in agentic systems",
+          description: "One program, three questions, and where each paper fits",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
