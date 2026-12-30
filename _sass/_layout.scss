@@ -320,3 +320,34 @@ html[data-theme="dark"] #site-header #light-toggle .ic-moon { display: none; }
   &::placeholder { color: var(--global-text-color-light); }
   &:focus { outline: none; border-color: var(--global-theme-color); }
 }
+
+/* Research map (home page, Research section). */
+.topic-map {
+  margin: 0 0 1.5rem;
+  svg { width: 100%; height: auto; display: block; }
+  figcaption { text-align: center; font-size: 0.85rem; color: var(--global-text-color-light); min-height: 1.4em; margin-top: 0.25rem; }
+  --tm-0: #4338ca; --tm-1: #0e7490; --tm-2: #15803d; --tm-3: #b45309; --tm-4: #be185d; --tm-5: #6d28d9;
+  .tm-t0 { --c: var(--tm-0); } .tm-t1 { --c: var(--tm-1); } .tm-t2 { --c: var(--tm-2); }
+  .tm-t3 { --c: var(--tm-3); } .tm-t4 { --c: var(--tm-4); } .tm-t5 { --c: var(--tm-5); }
+  .tm-edge { stroke: var(--c, var(--global-divider-color)); stroke-width: 2; opacity: 0.55; }
+  .tm-pedge { stroke-width: 1.2; opacity: 0.4; }
+  .tm-support { stroke-dasharray: 5 5; }
+  .tm-hub circle { fill: var(--global-theme-color); }
+  .tm-hub text { fill: #fff; font-size: 11px; font-weight: 600; }
+  .tm-topic { cursor: pointer; outline: none; }
+  .tm-topic circle { fill: var(--c); stroke: var(--global-card-bg-color); stroke-width: 3; }
+  .tm-topic text { fill: #fff; font-size: 10.5px; font-weight: 600; pointer-events: none; }
+  .tm-topic .tm-count { fill: var(--global-text-color-light); font-weight: 500; font-size: 10.5px; }
+  .tm-paper { cursor: pointer; outline: none; }
+  .tm-paper .tm-hit { fill: transparent; stroke: none; }
+  .tm-paper .tm-dot { fill: var(--global-card-bg-color); stroke: var(--c); stroke-width: 2.5; }
+  .tm-paper text { fill: var(--global-text-color); font-size: 11.5px; }
+  .tm-paper:hover .tm-dot, .tm-paper:focus .tm-dot { fill: var(--c); }
+  .tm-topic:focus circle { stroke: var(--global-text-color); }
+  .tm-dim .tm-edge, .tm-dim .tm-topic, .tm-dim .tm-paper { opacity: 0.18; transition: opacity 0.15s; }
+  .tm-dim .tm-on { opacity: 1; }
+}
+@media (max-width: 640px) {
+  .topic-map .tm-paper text { display: none; }
+}
+html[data-theme="dark"] .topic-map .tm-hub text { fill: #0f172a; }

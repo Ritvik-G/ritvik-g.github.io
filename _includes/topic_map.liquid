@@ -1,0 +1,11 @@
+{% comment %}
+  Research map: papers grouped by topic around the central research goal.
+  Data: _data/topic_map.yml. Behavior: assets/js/topic-map.js. Styles: _sass/_layout.scss (.topic-map).
+{% endcomment %}
+<figure class="topic-map" id="topic-map" aria-label="Map of research topics and papers">
+  <svg id="topic-map-svg" viewBox="0 0 960 840" role="img" aria-labelledby="tm-title">
+    <title id="tm-title">Research map: {{ site.data.topic_map.papers | size }} papers grouped under {{ site.data.topic_map.topics | size }} topics</title>
+  </svg>
+  <figcaption id="topic-map-caption" aria-live="polite">Tap a paper to jump to it, or a topic to filter the publication list.</figcaption>
+  <script type="application/json" id="topic-map-data">{{ site.data.topic_map | jsonify }}</script>
+</figure>

@@ -1,0 +1,39 @@
+# Data for the research map on the home page (Research section).
+# To add a paper: add a line under `papers` with its BibTeX key (the key from
+# _bibliography/papers.bib), a short label, and one topic id from `topics`.
+# `first: true` makes the dot larger (first-author work).
+hub: "Evaluation-gated self-improvement"
+
+topics:
+  - { id: orchestration, label: "Orchestration", core: true }
+  - { id: evaluation,    label: "Evaluation",    core: true }
+  - { id: improvement,   label: "Improvement",   core: true }
+  - { id: knowledge,     label: "Knowledge & grounding", short: "Knowledge" }
+  - { id: trust,         label: "Trust in generated content", short: "Trust" }
+  - { id: applied,       label: "Applied AI", short: "Applied AI" }
+
+papers:
+  - { key: garimella2026dyno,          label: "DYNO",                      topic: orchestration, first: true }
+  - { key: garimella2026kimo,          label: "KiMO",                      topic: orchestration, first: true }
+  - { key: garimella2026neurosymbolic, label: "Neurosymbolic MAS",         topic: orchestration, first: true }
+  - { key: garimella2026doing,         label: "Doing Less with More",      topic: orchestration, first: true }
+  - { key: garimella2026saag,          label: "SAAG",                      topic: evaluation,    first: true }
+  - { key: garimella2026rgfc,          label: "RGFC",                      topic: evaluation,    first: true }
+  - { key: garimella2026situ,          label: "In-Situ Eval",              topic: evaluation,    first: true }
+  - { key: garimella2026context,       label: "Context Matters",           topic: evaluation,    first: true }
+  - { key: garimella2026fatigue,       label: "Fatigue-Resistant PT",      topic: improvement,   first: true }
+  - { key: marwah2026cognitive,        label: "Cognitive Fatigue",         topic: improvement }
+  - { key: marwah2026chatsparent,      label: "Chatsparent",               topic: improvement }
+  - { key: marwah2026output,           label: "Output Language Confusion", topic: improvement }
+  - { key: garimella2025building,      label: "Multimodal KGs",            topic: knowledge,     first: true }
+  - { key: khandelwal2025neurolit,     label: "NeuroLit Navigator",        topic: knowledge }
+  - { key: vera2025ai,                 label: "AI-augmented search",       topic: knowledge }
+  - { key: chakraborty2023factify3m,   label: "FACTIFY3M",                 topic: trust }
+  - { key: roy2025defactify,           label: "Defactify-text",            topic: trust }
+  - { key: roy2025overview,            label: "Counter Turing Test",       topic: trust }
+  - { key: roy2026findings,            label: "CTT Findings",              topic: trust }
+  - { key: roy2026comprehensive,       label: "AI image detection",        topic: trust }
+  - { key: mana2026detonate,           label: "DETONATE",                  topic: trust }
+  - { key: mana2026tidier,             label: "TIDIER",                    topic: trust }
+  - { key: roy2026exploring,           label: "LLMs for mental health",    topic: applied }
+  - { key: ritvik2025evaluating,       label: "CNNs vs Transformers (CT)", topic: applied, first: true }

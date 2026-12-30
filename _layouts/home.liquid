@@ -47,6 +47,7 @@ layout: default
 
   <section id="research" class="home-section">
     <h2>research</h2>
+    {% include topic_map.liquid %}
     {% capture research_md %}{% include sections/research.md %}{% endcapture %}
     {{ research_md | markdownify }}
   </section>
@@ -97,3 +98,4 @@ layout: default
   </section>
 </div>
 <script defer src="{{ '/assets/js/home.js' | relative_url | bust_file_cache }}"></script>
+<script defer src="{{ '/assets/js/topic-map.js' | relative_url | bust_file_cache }}"></script>
