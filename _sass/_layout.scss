@@ -56,24 +56,8 @@ body.sticky-bottom-footer {
 html { scroll-behavior: smooth; }
 
 .home {
-  .hero {
-    display: flex;
-    align-items: center;
-    gap: 1.75rem;
-    padding: 1.5rem 0 1rem;
-
-    .hero-photo {
-      flex: 0 0 150px;
-      max-width: 150px;
-    }
-    .hero-text { flex: 1 1 auto; }
-    .post-title { margin-bottom: 0.25rem; }
-    .desc { margin-bottom: 0.5rem; }
-    .hero-icons { font-size: 1.6rem; margin: 0; padding: 0; }
-  }
-
   .home-section {
-    scroll-margin-top: 80px;
+    scroll-margin-top: var(--header-offset, 142px);
     padding: 2.25rem 0 1.5rem;
     border-top: 1px solid var(--global-divider-color);
 
@@ -120,11 +104,10 @@ html { scroll-behavior: smooth; }
 }
 
 @media (max-width: 576px) {
-  .home .hero { flex-direction: column; text-align: center; }
 }
 
 /* Keep the sticky navbar from hiding anchored papers. */
-.publications [id] { scroll-margin-top: 80px; }
+.publications [id] { scroll-margin-top: var(--header-offset, 142px); }
 
 /* ---------- Modern look: Inter, soft grey page, card sections ---------- */
 body,
@@ -139,27 +122,8 @@ body { font-weight: 400; line-height: 1.65; }
 h1, h2, h3, h4 { font-weight: 650; letter-spacing: -0.01em; }
 .post-title { font-weight: 400; }
 
-#navbar {
-  background: color-mix(in srgb, var(--global-bg-color) 82%, transparent);
-  backdrop-filter: saturate(180%) blur(12px);
-  -webkit-backdrop-filter: saturate(180%) blur(12px);
-  border-bottom: 1px solid var(--global-divider-color);
-  box-shadow: none;
-}
-.navbar .nav-link { font-weight: 500; font-size: 0.92rem; }
 
 .home {
-  .hero {
-    background: var(--global-card-bg-color);
-    border: 1px solid var(--global-divider-color);
-    border-radius: 16px;
-    padding: 1.75rem;
-    margin-top: 1.5rem;
-    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
-    .post-title { font-weight: 300; font-size: 2.4rem; }
-    .post-title .font-weight-bold { font-weight: 700; }
-  }
-
   .home-section {
     background: var(--global-card-bg-color);
     border: 1px solid var(--global-divider-color);
@@ -223,5 +187,136 @@ footer.fixed-bottom, footer.sticky-bottom { background: transparent; }
     padding-right: 0.6rem;
     vertical-align: top;
   }
-  .home .hero .post-title { font-size: 2rem; }
+}
+
+/* ---------- Persistent header: identity row + section tabs ---------- */
+body { padding-top: 0 !important; }
+
+#site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background: var(--global-bg-color);
+  border-bottom: 1px solid var(--global-divider-color);
+  box-shadow: 0 1px 0 rgba(16, 24, 40, 0.03);
+
+  .sh-top {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.7rem 0 0.2rem;
+  }
+
+  .sh-photo {
+    flex: 0 0 auto;
+    display: block;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 1px solid var(--global-divider-color);
+    picture, img, .sh-photo-img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; margin: 0; }
+  }
+
+  .sh-id { min-width: 0; }
+  .sh-name {
+    font-size: 1.45rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+    a { color: inherit; text-decoration: none; }
+  }
+  .sh-short { display: none; }
+  .sh-sub, .sh-email {
+    font-size: 0.9rem;
+    line-height: 1.35;
+    color: var(--global-text-color-light);
+  }
+
+  .sh-actions {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex: 0 0 auto;
+  }
+
+  .icon-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--global-divider-color);
+    background: var(--global-card-bg-color);
+    color: var(--global-text-color) !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.05rem;
+    padding: 0;
+    cursor: pointer;
+    text-decoration: none;
+    transition: border-color 0.15s, transform 0.15s;
+    line-height: 1;
+    svg { display: block; width: 20px; height: 20px; flex: 0 0 auto; }
+    &:hover { border-color: var(--global-theme-color); transform: translateY(-1px); }
+    &.icon-cv { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.02em; }
+  }
+
+  .sh-tabs {
+    display: flex;
+    gap: 0.2rem;
+    overflow-x: auto;
+    padding: 0.4rem 0 0.55rem;
+    scrollbar-width: none;
+    &::-webkit-scrollbar { display: none; }
+
+    .sh-tab {
+      flex: 0 0 auto;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 0.45rem 0.85rem;
+      border-radius: 8px;
+      color: var(--global-text-color) !important;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.15s;
+      &:hover { background: rgba(127, 127, 140, 0.12); }
+      &.active { background: rgba(127, 127, 140, 0.18); font-weight: 650; }
+    }
+  }
+}
+
+/* Light/dark toggle: moon while light (click for dark), sun while dark. */
+#site-header #light-toggle .ic-sun { display: none; }
+html[data-theme="dark"] #site-header #light-toggle .ic-sun { display: block; }
+html[data-theme="dark"] #site-header #light-toggle .ic-moon { display: none; }
+
+@media (max-width: 576px) {
+  #site-header {
+    .sh-top { gap: 0.6rem; padding-top: 0.5rem; }
+    .sh-photo { width: 40px; height: 40px; }
+    .sh-name { font-size: 1rem; white-space: nowrap; }
+    .sh-sub { font-size: 0.74rem; }
+    .sh-long { display: none; }
+    .sh-short { display: inline; }
+    .sh-email { display: none; }
+    .sh-actions { gap: 0.25rem; }
+    .icon-btn { width: 30px; height: 30px; svg { width: 16px; height: 16px; } &.icon-cv { font-size: 0.68rem; } }
+    .sh-tabs .sh-tab { font-size: 0.72rem; padding: 0.4rem 0.6rem; }
+  }
+}
+
+/* Search box that follows light/dark mode. */
+.bibsearch-form-input {
+  background: var(--global-card-bg-color);
+  color: var(--global-text-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 8px;
+  padding: 0.5rem 0.85rem;
+  width: 100%;
+  max-width: 420px;
+  &::placeholder { color: var(--global-text-color-light); }
+  &:focus { outline: none; border-color: var(--global-theme-color); }
 }

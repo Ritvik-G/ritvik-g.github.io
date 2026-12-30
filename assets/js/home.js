@@ -1,4 +1,13 @@
 (function () {
+  // Keep a CSS variable with the sticky header's height so anchored sections
+  // are never hidden underneath it.
+  var hdr = document.getElementById('site-header');
+  function headerH() { return hdr ? Math.round(hdr.getBoundingClientRect().height) : 120; }
+  function setH() { document.documentElement.style.setProperty('--header-offset', (headerH() + 12) + 'px'); }
+  setH();
+  window.addEventListener('resize', setH);
+  if (hdr && 'ResizeObserver' in window) new ResizeObserver(setH).observe(hdr);
+
   // The selected papers in About reuse the full list's ids; rename them so
   // #paper-key links land in the Publications section.
   document.querySelectorAll('#about [id]').forEach(function (el) {
@@ -52,20 +61,10 @@
   }
   window.addEventListener('hashchange', revealHash);
 
-  // ---- Phone menu: close after choosing a section, drop focus highlight ----
-  document.querySelectorAll('#navbarNav a.nav-link').forEach(function (a) {
-    a.addEventListener('click', function () {
-      a.blur();
-      var menu = document.getElementById('navbarNav');
-      var toggler = document.querySelector('.navbar-toggler');
-      if (menu && menu.classList.contains('show') && toggler) toggler.click();
-    });
-  });
-
   // ---- Scroll-spy for the section links in the navbar ----
   var links = {};
   document.querySelectorAll('#navbarNav a[data-section]').forEach(function (a) {
-    links[a.dataset.section] = a.parentElement;
+    links[a.dataset.section] = a;
   });
   var sections = Object.keys(links)
     .map(function (id) { return document.getElementById(id); })
@@ -80,6 +79,14 @@
     Object.keys(links).forEach(function (id) {
       links[id].classList.toggle('active', id === active);
     });
-  }, { rootMargin: '-80px 0px -60% 0px' });
+    // On narrow screens the tab row scrolls sideways: keep the active tab visible.
+    var nav = document.getElementById('navbarNav');
+    var cur = active && links[active];
+    if (nav && cur) {
+      var nr = nav.getBoundingClientRect(), cr = cur.getBoundingClientRect();
+      if (cr.left < nr.left) nav.scrollLeft -= (nr.left - cr.left) + 8;
+      else if (cr.right > nr.right) nav.scrollLeft += (cr.right - nr.right) + 8;
+    }
+  }, { rootMargin: '-' + (headerH() + 8) + 'px 0px -60% 0px' });
   sections.forEach(function (s) { io.observe(s); });
 })();

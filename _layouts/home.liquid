@@ -34,20 +34,6 @@ layout: default
 }
 </script>
 <div class="home">
-  <header class="hero">
-    {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-    <div class="hero-photo">
-      {% include figure.liquid loading="eager" path=profile_image_path class="img-fluid rounded-circle z-depth-1" alt="Ritvik Garimella" cache_bust=true %}
-    </div>
-    <div class="hero-text">
-      <h1 class="post-title">
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.last_name }}
-      </h1>
-      <p class="desc">{{ page.subtitle }}</p>
-      <div class="contact-icons hero-icons">{% include social.liquid %}</div>
-    </div>
-  </header>
-
   <section id="about" class="home-section">
     <h2>about</h2>
     {% capture about_md %}{% include sections/about.md %}{% endcapture %}
