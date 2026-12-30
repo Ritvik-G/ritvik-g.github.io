@@ -17,6 +17,7 @@ This is a single-page academic homepage. Every section below is an anchor on the
 - [Feed](https://ritvikg.com/feed.xml): Atom feed of notes
 
 ## Elsewhere
+- [CV (PDF)](https://ritvikg.com/assets/pdf/Ritvik_Garimella_CV.pdf)
 - [Google Scholar](https://scholar.google.com/citations?user=Qoo3fZIAAAAJ)
 - [GitHub](https://github.com/ritvik-g)
 - [LinkedIn](https://www.linkedin.com/in/ritvikg)
