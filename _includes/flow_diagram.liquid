@@ -1,0 +1,14 @@
+{%- comment -%}
+  Vertical flow diagram: one request goes down the steps and loops back to the top.
+  Data: _data/flow_2026.yml. Behavior: assets/js/flow-diagram.js. Styles: _sass/_layout.scss (.flow).
+{%- endcomment -%}
+<div class="flow" id="flow">
+  <div class="flow-controls">
+    <button type="button" id="flow-play" aria-pressed="true">Pause</button>
+    <span class="flow-hint">Click a step to pause on it.</span>
+  </div>
+  <div class="flow-v" id="flow-v" role="list" aria-label="Steps a request goes through, from input to improvement"></div>
+  <p class="flow-foot"><span class="flow-star">*</span> first-author publication</p>
+  <script type="application/json" id="flow-data">{{ site.data.flow_2026 | jsonify }}</script>
+</div>
+<script defer src="{{ '/assets/js/flow-diagram.js' | relative_url | bust_file_cache }}"></script>
