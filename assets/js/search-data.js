@@ -16,7 +16,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/notes/";
           },
-        },{id: "news-started-my-ph-d-in-computer-science-at-the-university-of-south-carolina",
+        },{id: "post-2026-recap-one-request-from-input-to-output",
+        
+          title: "2026 recap: one request, from input to output",
+        
+        description: "A recap of my 2026 research, drawn as the path one request takes through an LLM system, with every paper and project placed where it acts.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/notes/2026/2026-in-a-nutshell/";
+          
+        },
+      },{id: "news-started-my-ph-d-in-computer-science-at-the-university-of-south-carolina",
           title: 'Started my Ph.D. in Computer Science at the University of South Carolina.',
           description: "",
           section: "News",},{id: "news-joined-adt-as-an-artificial-intelligence-intern",
