@@ -20,7 +20,7 @@ ninja.data = [{
         
           title: "2026 recap: one request, from input to output",
         
-        description: "A recap of my 2026 research, drawn as the path one request takes through an LLM system, with every paper and project placed where it acts.",
+        description: "A recap of my 2026 research, drawn as the path one request takes through an LLM system, with every paper placed where it acts.",
         section: "Posts",
         handler: () => {
           
